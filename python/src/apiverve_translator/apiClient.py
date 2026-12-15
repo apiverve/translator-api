@@ -25,7 +25,7 @@ class TranslatorAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
         "text": {"type": "string", "required": True, "maxLength": 50000},
-        "target": {"type": "string", "required": True, "maxLength": 10},
+        "target": {"type": "string", "required": True, "maxLength": 40},
         "source": {"type": "string", "required": False},
         "format": {"type": "string", "required": False, "default": "text"}
     }
