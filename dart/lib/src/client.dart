@@ -50,8 +50,8 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [text] (required) - The text to translate [maxLength: 50000]
-/// * [target] (required) - The language code to translate the text to (e.g., fr, es, de) [maxLength: 10]
-/// * [source] - The language code of the text to translate (e.g., en). If left blank, language will be auto-detected
+/// * [target] (required) - The language code to translate the text to (e.g., fr, es, de); an English language name such as spanish is also accepted [maxLength: 40]
+/// * [source] - The language code of the text to translate (e.g., en), or an English language name. If left blank, language will be auto-detected
 /// * [format] - text (default) or html. With html, tags and attributes are kept and only the text between tags is translated; entities such as &amp; are decoded and may be translated as words. Any other value returns 400
 class TranslatorClient {
   final String apiKey;
@@ -61,7 +61,7 @@ class TranslatorClient {
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
     'text': ValidationRule(type: 'string', required: true, maxLength: 50000),
-    'target': ValidationRule(type: 'string', required: true, maxLength: 10),
+    'target': ValidationRule(type: 'string', required: true, maxLength: 40),
     'source': ValidationRule(type: 'string', required: false),
     'format': ValidationRule(type: 'string', required: false),
   };
