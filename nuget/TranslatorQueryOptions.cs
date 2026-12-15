@@ -17,13 +17,13 @@ namespace APIVerve.API.Translator
         public string Text { get; set; }
 
         /// <summary>
-        /// The language code to translate the text to (e.g., fr, es, de)
+        /// The language code to translate the text to (e.g., fr, es, de); an English language name such as spanish is also accepted
         /// </summary>
         [JsonProperty("target")]
         public string Target { get; set; }
 
         /// <summary>
-        /// The language code of the text to translate (e.g., en). If left blank, language will be auto-detected
+        /// The language code of the text to translate (e.g., en), or an English language name. If left blank, language will be auto-detected
         /// </summary>
         [JsonProperty("source")]
         public string Source { get; set; }
